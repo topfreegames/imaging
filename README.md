@@ -1,3 +1,5 @@
+# Fork notice: this is a fork of github.com/disintegration/imaging with the intent of using up-to-date dependencies
+
 # Imaging
 
 [![PkgGoDev](https://pkg.go.dev/badge/github.com/disintegration/imaging)](https://pkg.go.dev/github.com/disintegration/imaging)
